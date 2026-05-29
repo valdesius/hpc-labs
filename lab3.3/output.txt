@@ -1,0 +1,17 @@
+Normalized data (z-score):
+Market_A -0.4292 -0.4557 -0.4205 -0.0767 -0.3678
+Market_B -0.4610 -0.4991 -0.4617 -0.1580 -0.4367
+Hyper_C 1.4784 1.4973 1.4848 1.3586 1.4596
+Hyper_D 1.2876 1.2803 1.2788 1.1961 1.2872
+Shop_E -0.9506 -0.9331 -0.9561 -1.1871 -0.9884
+Shop_F -0.9252 -0.8897 -0.9252 -1.1329 -0.9539
+
+WPGMA merge steps:
+1. merge Shop_E + Shop_F, distance = 0.087221
+2. merge Market_A + Market_B, distance = 0.126282
+3. merge Hyper_C + Hyper_D, distance = 0.426646
+4. merge (Market_A,Market_B) + (Shop_E,Shop_F), distance = 1.446273
+5. merge ((Market_A,Market_B),(Shop_E,Shop_F)) + (Hyper_C,Hyper_D), distance = 4.574819
+
+Newick tree:
+(((Market_A,Market_B),(Shop_E,Shop_F)),(Hyper_C,Hyper_D));
